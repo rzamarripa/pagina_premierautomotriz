@@ -31,7 +31,14 @@
 
 .financiera-section {
   background-image: url("../img/grupoPremier/financiera/fondo-financiera-web.jpg");
+  background-position: center top;
+  min-height: 24vw;
   color: white;
+}
+
+/* Título de Financiera en gris para que se lea sobre el fondo blanco */
+.financiera-section h2 {
+  color: #555;
 }
 
 @media (max-width: 768px) {
