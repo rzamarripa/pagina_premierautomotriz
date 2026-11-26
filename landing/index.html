@@ -53,6 +53,22 @@
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
     <style>
+      #about {
+        position: relative;
+        margin: 0 !important;
+        height: 60vh;
+        padding: 100px !important;
+      }
+
+      /* En celular la sección toma la proporción del video (3:1) para no dejar franjas vacías */
+      @media (max-width: 767px) {
+        #about {
+          height: auto;
+          aspect-ratio: 3 / 1;
+          padding: 0 !important;
+        }
+      }
+
       #background-video {
         position: absolute;
         top: 0;
@@ -303,19 +319,11 @@
     <section
       id="about"
       class="container-fluid text-center wow fadeIn p-4 m-4"
-      style="
-        position: relative;
-        margin: 0 !important;
-        height: 60vh;
-
-        padding: 100px !important;
-      "
     >
-      <img
-        src="img/inicio/logos-agencias.jpg"
-        alt="Marcas y plazas de Premier Automotriz"
-        id="background-video"
-      />
+      <video autoplay muted loop playsinline preload="auto" id="background-video" aria-label="Marcas y plazas de Premier Automotriz">
+        <source src="img/inicio/videos/logos-agencias.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
     </section>
 
     <!-- dealers -->
